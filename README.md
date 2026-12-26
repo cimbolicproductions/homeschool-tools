@@ -1,10 +1,11 @@
 # Homeschool tools
 
-One page that links to four separate tools, each at its own address:
+One page that links to 5 separate tools, each at its own address:
 
 - [Phonics Word Cards](https://phonics-word-cards.vercel.app/)
 - [Read It Out Loud](https://cimbolicproductions.github.io/read-it-out-loud/)
 - [Worldline](https://worldline-history.vercel.app/)
+- [Daily Grammar](https://cimbolicproductions.github.io/daily-grammar/)
 - [Outing](https://outingsa.com/)
 
 Live at https://cimbolicproductions.github.io/homeschool-tools/

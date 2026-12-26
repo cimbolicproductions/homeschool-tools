@@ -13,6 +13,7 @@
   --purple: #5a2ca0;
   --yellow: #ffd02e;
   --green: #0b5f3e;
+  --black: #1c1c20;
   --orange: #ff8b2b;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   font-family: Nunito, "Trebuchet MS", sans-serif;
@@ -69,6 +70,7 @@ header p {
 .phonics { --units: 4; --rod: var(--purple); --on-rod: #fff; }
 .read { --units: 5; --rod: var(--yellow); --on-rod: var(--ink); }
 .history { --units: 6; --rod: var(--green); --on-rod: #fff; }
+.grammar { --units: 7; --rod: var(--black); --on-rod: #fff; --notch: rgb(255 255 255 / .38); }
 .outing { --units: 10; --rod: var(--orange); --on-rod: var(--ink); }
 
 .rod {
@@ -89,7 +91,7 @@ header p {
   position: absolute;
   inset: auto 0 0;
   height: .5rem;
-  background: repeating-linear-gradient(90deg, transparent 0 calc(100% / var(--units) - 2px), rgb(0 0 0 / .28) 0 calc(100% / var(--units)));
+  background: repeating-linear-gradient(90deg, transparent 0 calc(100% / var(--units) - 2px), var(--notch, rgb(0 0 0 / .28)) 0 calc(100% / var(--units)));
   clip-path: inset(0 2px 0 0);
 }
 
@@ -108,7 +110,7 @@ header p {
   border-radius: 0 0 .375rem .375rem;
 }
 
-.read img, .history img { object-position: left top; }
+.read img, .history img, .grammar img { object-position: left top; }
 
 .outing .rod { border-radius: .375rem; }
 
@@ -141,6 +143,7 @@ footer p { margin: 0; color: var(--soft-ink); font-weight: 650; }
   li:nth-child(2) :is(.rod, img) { animation-delay: 60ms; }
   li:nth-child(3) :is(.rod, img) { animation-delay: 110ms; }
   li:nth-child(4) :is(.rod, img) { animation-delay: 150ms; }
+  li:nth-child(5) :is(.rod, img) { animation-delay: 180ms; }
 }
 
 @keyframes from-left { from { transform: translateX(-3.5rem); } }
