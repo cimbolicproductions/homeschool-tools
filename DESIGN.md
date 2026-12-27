@@ -12,6 +12,7 @@
 | Yellow, 5 units | `#ffd02e`, ink text |
 | Green, 6 units | `#0b5f3e`, white text |
 | Black, 7 units | `#1c1c20`, white text, light notches |
+| Brown, 8 units | `#7d431d`, white text |
 | Orange, 10 units | `#ff8b2b`, ink text |
 
 - **Type:** Nunito only, self hosted. 900 for names, 650 for sentences.
